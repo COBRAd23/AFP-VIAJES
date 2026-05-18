@@ -18,7 +18,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-carbon/70 via-carbon/40 to-carbon/90" />
       </div>
 
-      <div className="relative z-10 container mx-auto px-6 text-center pt-24">
+      <div className="relative z-10 container mx-auto px-6 pt-24">
         <motion.span
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -32,7 +32,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-          className="text-white text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] text-balance max-w-5xl mx-auto"
+          className="text-white text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] text-balance max-w-5xl"
         >
           El personal de tu empresa{" "}
           <span className="text-sunset">llega. Siempre.</span>
@@ -42,7 +42,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.35 }}
-          className="mt-8 text-lg md:text-xl text-white/80 max-w-2xl mx-auto text-balance"
+          className="mt-8 text-lg md:text-xl text-white/80 max-w-2xl text-balance"
         >
           Transporte corporativo 24 horas para industrias de operación continua.
           Puntualidad, seguridad y logística a medida en Zárate y la región.
@@ -52,7 +52,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.55 }}
-          className="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center"
+          className="mt-10 flex flex-col sm:flex-row gap-4 justify-start items-start sm:items-center"
         >
           <a
             href="#contacto"

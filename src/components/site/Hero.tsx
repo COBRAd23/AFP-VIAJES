@@ -1,0 +1,86 @@
+import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+import heroImg from "@/assets/combi-hero.jpg";
+
+export function Hero() {
+  return (
+    <section
+      id="hero"
+      className="relative min-h-dvh flex items-center justify-center overflow-hidden"
+    >
+      <div className="absolute inset-0">
+        <img
+          src={heroImg}
+          alt="Combi corporativa AFP Viajes recorriendo la ruta al atardecer"
+          className="w-full h-full object-cover"
+          loading="eager"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-carbon/70 via-carbon/40 to-carbon/90" />
+      </div>
+
+      <div className="relative z-10 container mx-auto px-6 text-center pt-24">
+        <motion.span
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="inline-block text-xs tracking-[0.3em] uppercase text-sunset font-semibold mb-6 px-4 py-2 border border-sunset/30 rounded-full backdrop-blur-sm"
+        >
+          Transporte Corporativo · 24/7
+        </motion.span>
+
+        <motion.h1
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.9, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+          className="text-white text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] text-balance max-w-5xl mx-auto"
+        >
+          El personal de tu empresa{" "}
+          <span className="text-sunset">llega. Siempre.</span>
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.35 }}
+          className="mt-8 text-lg md:text-xl text-white/80 max-w-2xl mx-auto text-balance"
+        >
+          Transporte corporativo 24 horas para industrias de operación continua.
+          Puntualidad, seguridad y logística a medida en Zárate y la región.
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.55 }}
+          className="mt-10 flex flex-col sm:flex-row gap-4 justify-center items-center"
+        >
+          <a
+            href="#contacto"
+            className="group inline-flex items-center gap-3 bg-sunset text-carbon px-8 py-4 rounded-md font-bold text-base hover:brightness-110 transition-all animate-pulse-glow"
+          >
+            Cotizar Servicio Corporativo
+            <ArrowRight className="group-hover:translate-x-1 transition-transform" size={18} />
+          </a>
+          <a
+            href="#servicios"
+            className="text-white/90 hover:text-sunset transition-colors px-6 py-4 text-sm font-medium"
+          >
+            Ver servicios →
+          </a>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.2, duration: 1 }}
+          className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/50 text-xs tracking-widest uppercase"
+        >
+          <div className="flex flex-col items-center gap-2">
+            <span>Scroll</span>
+            <div className="w-px h-10 bg-gradient-to-b from-sunset to-transparent" />
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}

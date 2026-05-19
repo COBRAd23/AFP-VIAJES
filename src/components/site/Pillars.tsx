@@ -28,14 +28,14 @@ export function Pillars() {
       <div className="container mx-auto px-6">
         <div className="max-w-3xl">
           <Reveal>
-            <span className="text-sunset text-xs tracking-[0.3em] uppercase font-semibold">
+            <span className="text-[#18215e] text-xs tracking-[0.3em] uppercase font-semibold">
               Propuesta de Valor
             </span>
           </Reveal>
           <Reveal delay={1}>
             <h2 className="mt-4 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
               Tres pilares que sostienen{" "}
-              <span className="text-sunset">cada traslado</span>
+              <span className="text-[#18215e]">cada traslado</span>
             </h2>
           </Reveal>
         </div>
@@ -44,13 +44,13 @@ export function Pillars() {
           {PILLARS.map((p, i) => (
             <Reveal key={p.title} delay={i + 1}>
               <article className="group h-full p-8 rounded-2xl border border-border bg-white hover:bg-graphite hover:text-white hover:-translate-y-2 hover:shadow-elevated transition-all duration-500 cursor-default">
-                <div className="w-14 h-14 rounded-xl bg-sunset/10 group-hover:bg-sunset/20 flex items-center justify-center mb-6 transition-colors">
-                  <p.icon className="text-sunset group-hover:scale-110 transition-transform duration-500" size={26} />
+                <div className="w-14 h-14 rounded-xl bg-[#18215e]/10 group-hover:bg-[#18215e]/20 flex items-center justify-center mb-6 transition-colors">
+                  <p.icon className="text-[#18215e] group-hover:scale-110 transition-transform duration-500" size={26} />
                 </div>
-                <div className="text-xs uppercase tracking-widest text-muted-foreground group-hover:text-sunset/80 mb-2 transition-colors">
+                <div className="text-xs uppercase tracking-widest text-muted-foreground group-hover:text-[#18215e]/80 mb-2 transition-colors">
                   {p.sub}
                 </div>
-                <h3 className="text-3xl font-bold group-hover:text-sunset transition-colors">
+                <h3 className="text-3xl font-bold group-hover:text-[#18215e] transition-colors">
                   {p.title}
                 </h3>
                 <p className="mt-4 text-base leading-relaxed text-muted-foreground group-hover:text-white/70 transition-colors">

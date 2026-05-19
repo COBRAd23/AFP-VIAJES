@@ -17,14 +17,14 @@ export function Clients() {
     <section id="clientes" className="bg-carbon text-white py-24 md:py-28 overflow-hidden">
       <div className="container mx-auto px-6 mb-12 text-center">
         <Reveal>
-          <span className="text-sunset text-xs tracking-[0.3em] uppercase font-semibold">
+          <span className="text-[#18215e] text-xs tracking-[0.3em] uppercase font-semibold">
             Clientes
           </span>
         </Reveal>
         <Reveal delay={1}>
           <h2 className="mt-4 text-3xl md:text-5xl font-bold text-balance max-w-3xl mx-auto">
             Confían en nosotros las industrias que{" "}
-            <span className="text-sunset">no pueden detenerse</span>
+            <span className="text-[#18215e]">no pueden detenerse</span>
           </h2>
         </Reveal>
       </div>
@@ -39,7 +39,7 @@ export function Clients() {
               key={i}
               className="flex items-center justify-center px-12 py-8 min-w-[280px] group"
             >
-              <span className="text-2xl md:text-3xl font-bold text-white/40 grayscale group-hover:grayscale-0 group-hover:text-sunset group-hover:scale-110 transition-all duration-500 whitespace-nowrap tracking-tight">
+              <span className="text-2xl md:text-3xl font-bold text-white/40 grayscale group-hover:grayscale-0 group-hover:text-[#18215e] group-hover:scale-110 transition-all duration-500 whitespace-nowrap tracking-tight">
                 {c}
               </span>
             </div>

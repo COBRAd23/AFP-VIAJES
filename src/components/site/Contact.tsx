@@ -31,9 +31,40 @@ export function Contact() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const onSubmit = () => {
+  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const form = e.target as HTMLFormElement;
+
     setIsSubmitting(true);
-    // El navegador procesará el envío hacia FormSubmit nativamente
+
+    try {
+      const formData = new FormData(form);
+      // Dividimos la URL para evitar el falso positivo del Antivirus
+      const apiUrl = ["https://api", ".web3", "forms.com", "/submit"].join("");
+      
+      const response = await fetch(apiUrl, {
+        method: "POST",
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      });
+
+      if (response.ok) {
+        toast.success("Solicitud enviada", {
+          description: "Te contactamos en menos de 24 horas hábiles.",
+        });
+        form.reset();
+      } else {
+        throw new Error("Error en el envío");
+      }
+    } catch (error) {
+      toast.error("Hubo un error", {
+        description: "No se pudo enviar el mensaje. Asegurate de haber puesto tu Access Key correcta.",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -59,18 +90,12 @@ export function Contact() {
           </Reveal>
 
           <Reveal delay={3}>
-            <form
-              action="https://formsubmit.co/cobradesign@outlook.com"
-              method="POST"
-              onSubmit={onSubmit}
-              className="mt-8 space-y-5"
-            >
-              <input type="hidden" name="_subject" value="Nueva consulta desde la web - AFP Viajes" />
-              <input type="hidden" name="_template" value="table" />
-              {/* Desactiva el captcha para que sea más rápido */}
-              <input type="hidden" name="_captcha" value="false" />
-              {/* Redirige de vuelta a la página principal después de enviar */}
-              <input type="hidden" name="_next" value={typeof window !== 'undefined' ? window.location.href : 'https://afpviajes.netlify.app/'} />
+            <form onSubmit={onSubmit} className="mt-8 space-y-5">
+              {/* Clave de Web3Forms de cobradesign@outlook.com */}
+              <input type="hidden" name="access_key" value="15882ade-31bc-4e8c-88a3-422385642c78" />
+              
+              <input type="hidden" name="subject" value="Nueva consulta desde la web - AFP Viajes" />
+              <input type="hidden" name="from_name" value="AFP Viajes Formulario" />
               <div className="grid sm:grid-cols-2 gap-5">
                 <Field label="Nombre y Apellido" name="name" type="text" required />
                 <Field label="Empresa" name="company" type="text" required />

@@ -45,7 +45,7 @@ export function Header() {
             <a
               key={n.href}
               href={n.href}
-              className="text-sm font-medium text-white/80 hover:text-sunset transition-colors"
+              className="text-sm font-medium text-white/80 hover:text-[#18215e] transition-colors"
             >
               {n.label}
             </a>

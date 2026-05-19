@@ -47,7 +47,7 @@ export function Services() {
           <Reveal delay={2} className="md:col-span-2">
             <article className="group h-full p-8 rounded-2xl bg-graphite border border-white/10 hover:border-sunset/40 transition-all">
               <MapPin className="text-sunset mb-4 group-hover:scale-110 transition-transform" size={28} />
-              <h3 className="text-2xl font-bold">Puerta a Puerta</h3>
+              <h3 className="text-2xl font-bold">Buenas Rutas</h3>
               <p className="mt-3 text-white/70 text-sm leading-relaxed">
                 Logística domicilio-planta para personal jerárquico, técnicos y
                 visitas operativas.

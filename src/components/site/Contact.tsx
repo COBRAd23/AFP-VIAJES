@@ -59,9 +59,9 @@ export function Contact() {
           </Reveal>
 
           <Reveal delay={3}>
-            <form 
-              action="https://formsubmit.co/cobradesign@outlook.com" 
-              method="POST" 
+            <form
+              action="https://formsubmit.co/cobradesign@outlook.com"
+              method="POST"
               onSubmit={onSubmit}
               className="mt-8 space-y-5"
             >

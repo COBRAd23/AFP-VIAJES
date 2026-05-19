@@ -6,7 +6,6 @@ const CLIENTS = [
   "Bunge",
   "Terminal Zárate",
   "Nucleoeléctrica Argentina",
-  "Atucha",
   "Toyota Argentina",
   "Profertil",
 ];

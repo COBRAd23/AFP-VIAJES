@@ -77,7 +77,7 @@ export function Contact() {
             </span>
           </Reveal>
           <Reveal delay={1}>
-            <h2 className="mt-4 text-4xl md:text-5xl font-bold leading-tight text-balance">
+            <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-balance">
               Coordinemos tu{" "}
               <span className="text-[#18215e]">próximo traslado</span>
             </h2>

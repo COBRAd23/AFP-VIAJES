@@ -40,7 +40,7 @@ export function Fleet() {
             </span>
           </Reveal>
           <Reveal delay={1}>
-            <h2 className="mt-4 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
+            <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
               Unidades modernas,{" "}
               <span className="text-sunset">listas para operar</span>
             </h2>
@@ -85,7 +85,7 @@ export function Fleet() {
                   src={current.image}
                   alt={current.alt}
                   loading="lazy"
-                  className="w-full h-[420px] md:h-[520px] object-cover"
+                  className="w-full h-[300px] sm:h-[400px] lg:h-[520px] object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-tr from-carbon/40 to-transparent" />
               </div>

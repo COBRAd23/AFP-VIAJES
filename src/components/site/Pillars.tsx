@@ -33,7 +33,7 @@ export function Pillars() {
             </span>
           </Reveal>
           <Reveal delay={1}>
-            <h2 className="mt-4 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
+            <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
               Tres pilares que sostienen{" "}
               <span className="text-[#18215e]">cada traslado</span>
             </h2>

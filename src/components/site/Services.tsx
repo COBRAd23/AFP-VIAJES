@@ -14,7 +14,7 @@ export function Services() {
             </span>
           </Reveal>
           <Reveal delay={1}>
-            <h2 className="mt-4 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
+            <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
               Soluciones de transporte para{" "}
               <span className="text-[#18215e]">cada operación</span>
             </h2>

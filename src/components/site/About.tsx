@@ -13,7 +13,7 @@ export function About() {
             </span>
           </Reveal>
           <Reveal delay={1}>
-            <h2 className="mt-4 text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
+            <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-balance">
               Respaldamos el movimiento de las{" "}
               <span className="text-sunset">grandes industrias</span>
             </h2>
@@ -61,7 +61,7 @@ export function About() {
             <img
               src={flotaImg}
               alt="Flota de combis AFP Viajes en galpón industrial"
-              className="w-full h-[520px] object-cover"
+              className="w-full h-[320px] sm:h-[420px] lg:h-[520px] object-cover"
               loading="lazy"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-carbon/80 via-transparent to-transparent" />

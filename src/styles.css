@@ -139,3 +139,9 @@
   }
   .animate-pulse-glow-blue { animation: pulse-glow-blue 2.4s ease-out infinite; }
 }
+
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1440px !important;
+  }
+}

@@ -18,20 +18,17 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-carbon/70 via-carbon/40 to-carbon/90" />
       </div>
 
-      <div className="relative z-10 container mx-auto px-6 w-full flex flex-col flex-1 pt-32 pb-28 md:pb-32 justify-between">
-        <div>
-          <motion.span
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="inline-block text-xs tracking-[0.3em] uppercase text-[#18215e] font-semibold px-4 py-2 border border-[#18215e] bg-white/50 backdrop-blur-sm rounded-full"
-          >
-            Transporte Corporativo · 24/7
-          </motion.span>
-        </div>
-
+      <div className="relative z-10 container mx-auto px-6 w-full flex flex-col flex-1 pt-32 pb-28 md:pb-32 justify-end">
         <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-end w-full">
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-7 flex flex-col items-start gap-6">
+            <motion.span
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              className="inline-block text-xs tracking-[0.3em] uppercase text-[#18215e] font-semibold px-4 py-2 border border-[#18215e] bg-white/50 backdrop-blur-sm rounded-full"
+            >
+              Transporte Corporativo · 24/7
+            </motion.span>
 
             <motion.h1
               initial={{ opacity: 0, y: 30 }}

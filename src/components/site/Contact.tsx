@@ -72,14 +72,14 @@ export function Contact() {
       <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-16">
         <div>
           <Reveal>
-            <span className="text-sunset text-xs tracking-[0.3em] uppercase font-semibold">
+            <span className="text-[#18215e] text-xs tracking-[0.3em] uppercase font-semibold">
               Cotización
             </span>
           </Reveal>
           <Reveal delay={1}>
             <h2 className="mt-4 text-4xl md:text-5xl font-bold leading-tight text-balance">
               Coordinemos tu{" "}
-              <span className="text-sunset">próximo traslado</span>
+              <span className="text-[#18215e]">próximo traslado</span>
             </h2>
           </Reveal>
           <Reveal delay={2}>
@@ -108,20 +108,20 @@ export function Contact() {
                 <label className="block text-xs uppercase tracking-widest font-semibold text-muted-foreground mb-2">
                   Mensaje / Requerimiento
                 </label>
-                <textarea
+                 <textarea
                   name="message"
                   required
                   rows={5}
                   maxLength={1000}
-                  className="w-full px-4 py-3 bg-muted/50 border border-border rounded-md focus:border-sunset focus:ring-2 focus:ring-sunset/20 outline-none transition-all resize-none"
+                  className="w-full px-4 py-3 bg-muted/50 border border-border rounded-md focus:border-[#18215e] focus:ring-2 focus:ring-[#18215e]/20 outline-none transition-all resize-none"
                 />
               </div>
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="group relative overflow-hidden w-full sm:w-auto px-8 py-4 rounded-md font-bold text-sm border-2 border-sunset text-sunset hover:text-carbon transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+                className="group relative overflow-hidden w-full sm:w-auto px-8 py-4 rounded-md font-bold text-sm border-2 border-[#18215e] text-[#18215e] hover:text-white transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
               >
-                <span className="absolute inset-0 bg-sunset translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
+                <span className="absolute inset-0 bg-[#18215e] translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
                 <span className="relative">{isSubmitting ? "Enviando..." : "Enviar Solicitud →"}</span>
               </button>
             </form>
@@ -130,7 +130,7 @@ export function Contact() {
 
         <div>
           <Reveal>
-            <span className="text-sunset text-xs tracking-[0.3em] uppercase font-semibold">
+            <span className="text-[#18215e] text-xs tracking-[0.3em] uppercase font-semibold">
               Preguntas Frecuentes
             </span>
           </Reveal>
@@ -154,7 +154,7 @@ export function Contact() {
                       <span className="font-semibold text-base">{f.q}</span>
                       <Plus
                         size={20}
-                        className={`text-sunset flex-shrink-0 transition-transform duration-300 ${isOpen ? "rotate-45" : ""
+                        className={`text-[#18215e] flex-shrink-0 transition-transform duration-300 ${isOpen ? "rotate-45" : ""
                           }`}
                       />
                     </button>
@@ -195,7 +195,7 @@ function Field({ label, name, type, required }: { label: string; name: string; t
         name={name}
         required={required}
         maxLength={255}
-        className="w-full px-4 py-3 bg-muted/50 border border-border rounded-md focus:border-sunset focus:ring-2 focus:ring-sunset/20 outline-none transition-all"
+        className="w-full px-4 py-3 bg-muted/50 border border-border rounded-md focus:border-[#18215e] focus:ring-2 focus:ring-[#18215e]/20 outline-none transition-all"
       />
     </div>
   );

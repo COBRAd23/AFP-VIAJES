@@ -34,16 +34,16 @@ export function Footer() {
           </div>
         </div>
 
-        <div>
+        <div className="lg:pl-12">
           <h3 className="text-[#18215e] text-xs uppercase tracking-widest font-semibold mb-5">
             Navegación
           </h3>
           <ul className="space-y-3 text-sm text-white/70">
-            <li><a href="#quienes-somos" className="hover:text-sunset transition-colors">Quiénes Somos</a></li>
-            <li><a href="#pilares" className="hover:text-sunset transition-colors">Pilares</a></li>
-            <li><a href="#servicios" className="hover:text-sunset transition-colors">Servicios</a></li>
-            <li><a href="#flota" className="hover:text-sunset transition-colors">Flota</a></li>
-            <li><a href="#contacto" className="hover:text-sunset transition-colors">Contacto</a></li>
+            <li><a href="#quienes-somos" className="hover:text-[#18215e] transition-colors">Quiénes Somos</a></li>
+            <li><a href="#pilares" className="hover:text-[#18215e] transition-colors">Pilares</a></li>
+            <li><a href="#servicios" className="hover:text-[#18215e] transition-colors">Servicios</a></li>
+            <li><a href="#flota" className="hover:text-[#18215e] transition-colors">Flota</a></li>
+            <li><a href="#contacto" className="hover:text-[#18215e] transition-colors">Contacto</a></li>
           </ul>
         </div>
 
@@ -58,13 +58,13 @@ export function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Phone size={16} className="text-[#18215e] flex-shrink-0" />
-              <a href="https://wa.me/5491131140816" target="_blank" rel="noreferrer" className="hover:text-sunset transition-colors">
+              <a href="https://wa.me/5491131140816" target="_blank" rel="noreferrer" className="hover:text-[#18215e] transition-colors">
                 +54 9 11 3114-0816
               </a>
             </li>
             <li className="flex items-center gap-3">
               <Mail size={16} className="text-[#18215e] flex-shrink-0" />
-              <a href="mailto:afp_sg@yahoo.com.ar" className="hover:text-sunset transition-colors">
+              <a href="mailto:afp_sg@yahoo.com.ar" className="hover:text-[#18215e] transition-colors">
                 afp_sg@yahoo.com.ar
               </a>
             </li>

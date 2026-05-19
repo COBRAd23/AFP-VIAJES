@@ -1,6 +1,6 @@
 import { Users, MapPin, Zap, Star } from "lucide-react";
 import { Reveal } from "./Reveal";
-import flotaImg from "@/assets/combis-flota.webp";
+import flotaImg from "@/assets/ciudad.webp";
 import cronoImg from "@/assets/crono-uno.webp";
 
 export function Services() {

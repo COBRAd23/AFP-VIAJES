@@ -14,7 +14,7 @@ export function Footer() {
           <div className="mt-6 rounded-xl overflow-hidden border border-white/10 grayscale opacity-80 hover:opacity-100 transition-opacity">
             <iframe
               title="Ubicación AFP Viajes en Zárate"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3273.5!2d-59.0274!3d-34.0992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzTCsDA1JzU3LjEiUyA1OcKwMDEnMzguNiJX!5e0!3m2!1ses!2sar!4v1700000000000"
+              src="https://maps.google.com/maps?q=Bernardo%20de%20Irigoyen%20904,%20Zarate,%20Bs.%20As.&t=&z=15&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="200"
               style={{ border: 0 }}
@@ -44,15 +44,19 @@ export function Footer() {
           <ul className="space-y-4 text-sm text-white/70">
             <li className="flex items-start gap-3">
               <MapPin size={16} className="text-sunset mt-0.5 flex-shrink-0" />
-              <span>Zárate, Buenos Aires<br />Argentina</span>
+              <span>Bernardo de Irigoyen 904<br />Zárate, Bs. As.</span>
             </li>
             <li className="flex items-center gap-3">
               <Phone size={16} className="text-sunset flex-shrink-0" />
-              <span>+54 9 3487 000-000</span>
+              <a href="https://wa.me/5491131140816" target="_blank" rel="noreferrer" className="hover:text-sunset transition-colors">
+                +54 9 11 3114-0816
+              </a>
             </li>
             <li className="flex items-center gap-3">
               <Mail size={16} className="text-sunset flex-shrink-0" />
-              <span>contacto@afpviajes.com.ar</span>
+              <a href="mailto:afp_sg@yahoo.com.ar" className="hover:text-sunset transition-colors">
+                afp_sg@yahoo.com.ar
+              </a>
             </li>
             <li className="flex items-center gap-3">
               <Clock size={16} className="text-sunset flex-shrink-0" />

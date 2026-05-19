@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-dvh flex items-end justify-center overflow-hidden"
+      className="relative min-h-dvh flex flex-col overflow-hidden"
     >
       <div className="absolute inset-0">
         <img
@@ -18,17 +18,20 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-b from-carbon/70 via-carbon/40 to-carbon/90" />
       </div>
 
-      <div className="relative z-10 container mx-auto px-6 w-full pb-28 md:pb-32 pt-32">
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-end">
+      <div className="relative z-10 container mx-auto px-6 w-full flex flex-col flex-1 pt-32 pb-28 md:pb-32 justify-between">
+        <div>
+          <motion.span
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="inline-block text-xs tracking-[0.3em] uppercase text-sunset font-semibold px-4 py-2 border border-sunset/30 rounded-full backdrop-blur-sm"
+          >
+            Transporte Corporativo · 24/7
+          </motion.span>
+        </div>
+
+        <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-end w-full">
           <div className="lg:col-span-7">
-            <motion.span
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="inline-block text-xs tracking-[0.3em] uppercase text-sunset font-semibold mb-6 px-4 py-2 border border-sunset/30 rounded-full backdrop-blur-sm"
-            >
-              Transporte Corporativo · 24/7
-            </motion.span>
 
             <motion.h1
               initial={{ opacity: 0, y: 30 }}

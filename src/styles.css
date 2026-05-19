@@ -132,4 +132,10 @@
     50% { box-shadow: 0 0 0 16px oklch(0.74 0.16 50 / 0); }
   }
   .animate-pulse-glow { animation: pulse-glow 2.4s ease-out infinite; }
+
+  @keyframes pulse-glow-blue {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(24, 33, 94, 0.6); }
+    50% { box-shadow: 0 0 0 16px rgba(24, 33, 94, 0); }
+  }
+  .animate-pulse-glow-blue { animation: pulse-glow-blue 2.4s ease-out infinite; }
 }

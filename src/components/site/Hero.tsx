@@ -61,14 +61,14 @@ export function Hero() {
             >
               <a
                 href="#contacto"
-                className="group inline-flex items-center gap-3 bg-sunset text-carbon px-8 py-4 rounded-md font-bold text-base hover:brightness-110 transition-all animate-pulse-glow"
+                className="group inline-flex items-center gap-3 bg-[#18215e] text-white px-8 py-4 rounded-md font-bold text-base hover:brightness-110 transition-all animate-pulse-glow-blue"
               >
                 Cotizar Servicio Corporativo
                 <ArrowRight className="group-hover:translate-x-1 transition-transform" size={18} />
               </a>
               <a
                 href="#servicios"
-                className="text-white/90 hover:text-sunset transition-colors px-6 py-4 text-sm font-medium"
+                className="text-white/90 hover:text-[#18215e] transition-colors px-6 py-4 text-sm font-medium"
               >
                 Ver servicios →
               </a>

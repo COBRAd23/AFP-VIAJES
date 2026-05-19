@@ -37,10 +37,11 @@ export function Hero() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-              className="text-white text-5xl md:text-7xl lg:text-[5.5rem] font-bold leading-[0.95] text-balance"
+              className="text-white text-5xl md:text-7xl lg:text-[5.5rem] font-bold leading-[0.95]"
             >
-              El personal de tu empresa{" "}
-              <span className="text-sunset">llega. Siempre.</span>
+              El personal de<br />
+              tu empresa <span className="text-sunset">llega.<br />
+              Siempre.</span>
             </motion.h1>
           </div>
 

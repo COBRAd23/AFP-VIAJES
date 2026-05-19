@@ -34,19 +34,19 @@ export function Contact() {
   const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = e.target as HTMLFormElement;
-    
+
     setIsSubmitting(true);
-    
+
     try {
       const formData = new FormData(form);
-      const response = await fetch("https://formsubmit.co/ajax/cobradeisgn@outlook.com", {
+      const response = await fetch("https://formsubmit.co/ajax/cobradesign@outlook.com", {
         method: "POST",
         body: formData,
         headers: {
           'Accept': 'application/json'
         }
       });
-      
+
       if (response.ok) {
         toast.success("Solicitud enviada", {
           description: "Te contactamos en menos de 24 horas hábiles.",
@@ -148,9 +148,8 @@ export function Contact() {
                       <span className="font-semibold text-base">{f.q}</span>
                       <Plus
                         size={20}
-                        className={`text-sunset flex-shrink-0 transition-transform duration-300 ${
-                          isOpen ? "rotate-45" : ""
-                        }`}
+                        className={`text-sunset flex-shrink-0 transition-transform duration-300 ${isOpen ? "rotate-45" : ""
+                          }`}
                       />
                     </button>
                     <AnimatePresence initial={false}>

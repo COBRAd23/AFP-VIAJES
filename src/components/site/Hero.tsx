@@ -24,7 +24,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="inline-block text-xs tracking-[0.3em] uppercase text-sunset font-semibold px-4 py-2 border border-sunset/30 rounded-full backdrop-blur-sm"
+            className="inline-block text-xs tracking-[0.3em] uppercase text-[#18215e] font-semibold px-4 py-2 border border-[#18215e] bg-white/50 backdrop-blur-sm rounded-full"
           >
             Transporte Corporativo · 24/7
           </motion.span>

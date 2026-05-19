@@ -52,7 +52,7 @@ export function Header() {
           ))}
           <a
             href="#contacto"
-            className="bg-sunset text-carbon px-5 py-2.5 rounded-md font-semibold text-sm hover:brightness-110 transition-all hover:shadow-glow"
+            className="bg-[#18215e] text-white px-5 py-2.5 rounded-md font-semibold text-sm hover:brightness-110 transition-all hover:shadow-glow"
           >
             Cotizar Servicio
           </a>
@@ -83,7 +83,7 @@ export function Header() {
             <a
               href="#contacto"
               onClick={() => setOpen(false)}
-              className="bg-sunset text-carbon px-5 py-3 rounded-md font-semibold text-center mt-2"
+              className="bg-[#18215e] text-white px-5 py-3 rounded-md font-semibold text-center mt-2"
             >
               Cotizar Servicio
             </a>

@@ -8,6 +8,7 @@ import { Fleet } from "@/components/site/Fleet";
 import { Clients } from "@/components/site/Clients";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
+import { BackToTop } from "@/components/site/BackToTop";
 import { Toaster } from "@/components/ui/sonner";
 
 export const Route = createFileRoute("/")({
@@ -43,6 +44,7 @@ function Index() {
       <Clients />
       <Contact />
       <Footer />
+      <BackToTop />
       <Toaster richColors theme="dark" />
     </main>
   );

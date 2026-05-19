@@ -5,7 +5,7 @@ import cronoImg from "@/assets/crono-uno.webp";
 
 export function Services() {
   return (
-    <section id="servicios" className="bg-carbon text-white py-24 md:py-32">
+    <section id="servicios" className="bg-[#18215e] text-white py-24 md:py-32">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mb-16">
           <Reveal>

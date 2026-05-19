@@ -84,7 +84,7 @@ export function Hero() {
         >
           <div className="flex flex-col items-center gap-2">
             <span>Scroll</span>
-            <div className="w-px h-10 bg-gradient-to-b from-sunset to-transparent" />
+            <div className="w-px h-10 bg-gradient-to-b from-[#18215e] to-transparent" />
           </div>
         </motion.div>
       </div>

@@ -53,11 +53,16 @@ export function Contact() {
         });
         form.reset();
       } else {
-        throw new Error("Error de respuesta");
+        let errorMsg = "Error de respuesta";
+        try {
+          const data = await response.json();
+          errorMsg = data.message || errorMsg;
+        } catch (e) {}
+        throw new Error(errorMsg);
       }
-    } catch (error) {
+    } catch (error: any) {
       toast.error("Hubo un error", {
-        description: "No se pudo enviar el mensaje. Por favor, intentá nuevamente.",
+        description: error.message || "No se pudo enviar el mensaje. Por favor, intentá nuevamente.",
       });
     } finally {
       setIsSubmitting(false);

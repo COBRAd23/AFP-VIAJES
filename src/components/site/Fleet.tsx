@@ -2,8 +2,8 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Check } from "lucide-react";
 import { Reveal } from "./Reveal";
-import combisImg from "@/assets/combis-flota.jpg";
-import cronosImg from "@/assets/cronos-flota.jpg";
+import combisImg from "@/assets/combis-flota.webp";
+import cronosImg from "@/assets/cronos-flota.webp";
 
 const TABS = [
   {

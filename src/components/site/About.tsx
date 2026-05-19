@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Reveal } from "./Reveal";
-import flotaImg from "@/assets/combis-flota.jpg";
+import flotaImg from "@/assets/combis-flota.webp";
 
 export function About() {
   return (

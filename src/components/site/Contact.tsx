@@ -31,42 +31,9 @@ export function Contact() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    const form = e.target as HTMLFormElement;
-
+  const onSubmit = () => {
     setIsSubmitting(true);
-
-    try {
-      const formData = new FormData(form);
-      const response = await fetch("https://formsubmit.co/ajax/cobradesign@outlook.com", {
-        method: "POST",
-        body: formData,
-        headers: {
-          'Accept': 'application/json'
-        }
-      });
-
-      if (response.ok) {
-        toast.success("Solicitud enviada", {
-          description: "Te contactamos en menos de 24 horas hábiles.",
-        });
-        form.reset();
-      } else {
-        let errorMsg = "Error de respuesta";
-        try {
-          const data = await response.json();
-          errorMsg = data.message || errorMsg;
-        } catch (e) {}
-        throw new Error(errorMsg);
-      }
-    } catch (error: any) {
-      toast.error("Hubo un error", {
-        description: error.message || "No se pudo enviar el mensaje. Por favor, intentá nuevamente.",
-      });
-    } finally {
-      setIsSubmitting(false);
-    }
+    // El navegador procesará el envío hacia FormSubmit nativamente
   };
 
   return (
@@ -92,9 +59,18 @@ export function Contact() {
           </Reveal>
 
           <Reveal delay={3}>
-            <form onSubmit={onSubmit} className="mt-8 space-y-5">
+            <form 
+              action="https://formsubmit.co/cobradesign@outlook.com" 
+              method="POST" 
+              onSubmit={onSubmit}
+              className="mt-8 space-y-5"
+            >
               <input type="hidden" name="_subject" value="Nueva consulta desde la web - AFP Viajes" />
               <input type="hidden" name="_template" value="table" />
+              {/* Desactiva el captcha para que sea más rápido */}
+              <input type="hidden" name="_captcha" value="false" />
+              {/* Redirige de vuelta a la página principal después de enviar */}
+              <input type="hidden" name="_next" value={typeof window !== 'undefined' ? window.location.href : 'https://afpviajes.netlify.app/'} />
               <div className="grid sm:grid-cols-2 gap-5">
                 <Field label="Nombre y Apellido" name="name" type="text" required />
                 <Field label="Empresa" name="company" type="text" required />

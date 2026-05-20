@@ -91,8 +91,8 @@ export function Contact() {
 
           <Reveal delay={3}>
             <form onSubmit={onSubmit} className="mt-8 space-y-5">
-              {/* Clave de Web3Forms de cobradesign@outlook.com */}
-              <input type="hidden" name="access_key" value="15882ade-31bc-4e8c-88a3-422385642c78" />
+              {/* Clave de Web3Forms de afp_sg@yahoo.com.ar */}
+              <input type="hidden" name="access_key" value="b7bc486a-83d8-4c70-ad80-80f18ef9676f" />
               
               <input type="hidden" name="subject" value="Nueva consulta desde la web - AFP Viajes" />
               <input type="hidden" name="from_name" value="AFP Viajes Formulario" />

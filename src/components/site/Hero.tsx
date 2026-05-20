@@ -1,20 +1,59 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import heroImg from "@/assets/combi-hero.webp";
 
 export function Hero() {
+  const [isHovered, setIsHovered] = useState(false);
+
   return (
     <section
       id="hero"
       className="relative min-h-dvh flex flex-col overflow-hidden"
     >
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 select-none">
         <img
           src={heroImg}
           alt="Combi corporativa AFP Viajes recorriendo la ruta al atardecer"
           className="w-full h-full object-cover"
           loading="eager"
         />
+        
+        {/* Haces de luces de los faros con opacidad controlada por React */}
+        <svg
+          viewBox="0 0 1682 935"
+          preserveAspectRatio="xMidYMid slice"
+          className="absolute inset-0 w-full h-full pointer-events-none z-10"
+        >
+          <defs>
+            {/* Brillo central del faro */}
+            <radialGradient id="bulb-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#ffffff" stopOpacity="1" />
+              <stop offset="30%" stopColor="#fffae6" stopOpacity="0.9" />
+              <stop offset="70%" stopColor="#ffbb33" stopOpacity="0.4" />
+              <stop offset="100%" stopColor="#ffbb33" stopOpacity="0" />
+            </radialGradient>
+          </defs>
+
+          {/* Destello de faros minimalista y elegante */}
+          <g className={`transition-opacity duration-300 ease-in-out ${isHovered ? 'opacity-100 animate-headlight-flash' : 'opacity-0'}`}>
+            {/* Destello de lente faro izquierdo (nuestro izquierdo) */}
+            <circle cx="930" cy="545" r="45" fill="url(#bulb-glow)" />
+            <circle cx="930" cy="545" r="8" fill="#ffffff" />
+
+            {/* Destello de lente faro derecho (nuestro derecho, calibrado a la perfección) */}
+            <circle cx="1255" cy="538" r="40" fill="url(#bulb-glow)" />
+            <circle cx="1255" cy="538" r="6" fill="#ffffff" />
+          </g>
+        </svg>
+
+        {/* Zona interactiva invisible de hover exclusivamente sobre la camioneta (evita solapamiento con botones y texto) */}
+        <div
+          className="absolute top-[8%] bottom-[28%] right-0 w-full lg:w-[56%] z-20 cursor-pointer pointer-events-auto"
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
+        />
+
         <div className="absolute inset-0 bg-gradient-to-b from-carbon/70 via-carbon/40 to-carbon/90" />
       </div>
 

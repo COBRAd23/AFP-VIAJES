@@ -138,6 +138,19 @@
     50% { box-shadow: 0 0 0 16px rgba(24, 33, 94, 0); }
   }
   .animate-pulse-glow-blue { animation: pulse-glow-blue 2.4s ease-out infinite; }
+
+  @keyframes headlight-flash {
+    0% { opacity: 0; }
+    4% { opacity: 1; }
+    8% { opacity: 0.15; }
+    12% { opacity: 1; }
+    16% { opacity: 0.2; }
+    20%, 100% { opacity: 1; }
+  }
+  
+  .animate-headlight-flash {
+    animation: headlight-flash 2.5s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+  }
 }
 
 @media (min-width: 1440px) {

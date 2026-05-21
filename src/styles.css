@@ -120,6 +120,14 @@
   .bg-sunset { background-color: var(--sunset); }
   .border-sunset { border-color: var(--sunset); }
 
+  .client-logo {
+    filter: grayscale(100%) opacity(0.4);
+    transition: filter 0.5s ease, opacity 0.5s ease;
+  }
+  .group:hover .client-logo {
+    filter: brightness(0) saturate(100%) invert(10%) sepia(87%) saturate(2250%) hue-rotate(224deg) brightness(92%) contrast(104%) opacity(1);
+  }
+
   @keyframes marquee {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }

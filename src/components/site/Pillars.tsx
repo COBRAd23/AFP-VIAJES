@@ -12,7 +12,7 @@ const PILLARS = [
     icon: ShieldCheck,
     title: "Seguridad",
     sub: "Estándares industriales",
-    text: "Choferes habilitados, unidades con mantenimiento preventivo permanente y protocolos de ingreso a planta. Cumplimos cada requisito SHE.",
+    text: "Choferes habilitados, unidades con mantenimiento preventivo permanente y protocolos de ingreso a planta.",
   },
   {
     icon: InfinityIcon,

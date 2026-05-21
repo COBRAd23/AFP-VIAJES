@@ -5,9 +5,13 @@ const CLIENTS = [
   "SCC Power",
   "Bunge",
   "Terminal Zárate",
+  "Masterclean",
   "Nucleoeléctrica Argentina",
-  "Toyota Argentina",
-  "Profertil",
+  "Deka Ingenieria",
+  "Inmantec",
+  "Vialco",
+  "Electroingenieria S.A.",
+  "B y V Aislaciones S.R.L",
 ];
 
 export function Clients() {

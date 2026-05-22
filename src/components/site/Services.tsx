@@ -9,7 +9,7 @@ export function Services() {
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mb-16">
           <Reveal>
-            <span className="text-[#18215e] text-xs tracking-[0.3em] uppercase font-semibold">
+            <span className="text-white/40 text-xs tracking-[0.3em] uppercase font-semibold">
               Servicios
             </span>
           </Reveal>

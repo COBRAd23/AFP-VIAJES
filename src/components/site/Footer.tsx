@@ -35,41 +35,41 @@ export function Footer() {
         </div>
 
         <div className="lg:pl-12">
-          <h3 className="text-[#18215e] text-xs uppercase tracking-widest font-semibold mb-5">
+          <h3 className="text-white/40 text-xs uppercase tracking-widest font-semibold mb-5">
             Navegación
           </h3>
           <ul className="space-y-3 text-sm text-white/70">
-            <li><a href="#quienes-somos" className="hover:text-[#18215e] transition-colors">Quiénes Somos</a></li>
-            <li><a href="#pilares" className="hover:text-[#18215e] transition-colors">Pilares</a></li>
-            <li><a href="#servicios" className="hover:text-[#18215e] transition-colors">Servicios</a></li>
-            <li><a href="#flota" className="hover:text-[#18215e] transition-colors">Flota</a></li>
-            <li><a href="#contacto" className="hover:text-[#18215e] transition-colors">Contacto</a></li>
+            <li><a href="#quienes-somos" className="hover:text-white transition-colors">Quiénes Somos</a></li>
+            <li><a href="#pilares" className="hover:text-white transition-colors">Pilares</a></li>
+            <li><a href="#servicios" className="hover:text-white transition-colors">Servicios</a></li>
+            <li><a href="#flota" className="hover:text-white transition-colors">Flota</a></li>
+            <li><a href="#contacto" className="hover:text-white transition-colors">Contacto</a></li>
           </ul>
         </div>
 
         <div>
-          <h3 className="text-[#18215e] text-xs uppercase tracking-widest font-semibold mb-5">
+          <h3 className="text-white/40 text-xs uppercase tracking-widest font-semibold mb-5">
             Contacto
           </h3>
           <ul className="space-y-4 text-sm text-white/70">
             <li className="flex items-start gap-3">
-              <MapPin size={16} className="text-[#18215e] mt-0.5 flex-shrink-0" />
+              <MapPin size={16} className="text-white/40 mt-0.5 flex-shrink-0" />
               <span>Bernardo de Irigoyen 904<br />Zárate, Bs. As.</span>
             </li>
             <li className="flex items-center gap-3">
-              <Phone size={16} className="text-[#18215e] flex-shrink-0" />
-              <a href="https://wa.me/5491131140816" target="_blank" rel="noreferrer" className="hover:text-[#18215e] transition-colors">
+              <Phone size={16} className="text-white/40 flex-shrink-0" />
+              <a href="https://wa.me/5491131140816" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">
                 +54 9 11 3114-0816
               </a>
             </li>
             <li className="flex items-center gap-3">
-              <Mail size={16} className="text-[#18215e] flex-shrink-0" />
-              <a href="mailto:afp_sg@yahoo.com.ar" className="hover:text-[#18215e] transition-colors">
+              <Mail size={16} className="text-white/40 flex-shrink-0" />
+              <a href="mailto:afp_sg@yahoo.com.ar" className="hover:text-white transition-colors">
                 afp_sg@yahoo.com.ar
               </a>
             </li>
             <li className="flex items-center gap-3">
-              <Clock size={16} className="text-[#18215e] flex-shrink-0" />
+              <Clock size={16} className="text-white/40 flex-shrink-0" />
               <span>24/7 · 365 días</span>
             </li>
           </ul>

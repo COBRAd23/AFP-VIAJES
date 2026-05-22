@@ -35,7 +35,7 @@ export function Clients() {
     <section id="clientes" className="bg-carbon text-white py-24 md:py-28 overflow-hidden">
       <div className="container mx-auto px-6 mb-12 text-center">
         <Reveal>
-          <span className="text-[#18215e] text-xs tracking-[0.3em] uppercase font-semibold">
+          <span className="text-white/40 text-xs tracking-[0.3em] uppercase font-semibold">
             Clientes
           </span>
         </Reveal>

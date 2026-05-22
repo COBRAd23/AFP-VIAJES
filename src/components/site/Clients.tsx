@@ -14,7 +14,7 @@ import byvLogo from "@/assets/img clients/byv.png";
 import qualitaLogo from "@/assets/img clients/qualita.png";
 
 const CLIENTS = [
-  { name: "Termoeléctrica Manuel Belgrano", logo: mbelgranoLogo },
+  { name: "Termoeléctrica M.Belgrano", logo: mbelgranoLogo },
   { name: "SCC Power", logo: sccLogo },
   { name: "Bunge", logo: bungeLogo },
   { name: "Terminal Zárate", logo: terminalzLogo },

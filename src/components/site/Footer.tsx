@@ -39,11 +39,12 @@ export function Footer() {
             Navegación
           </h3>
           <ul className="space-y-3 text-sm text-white/70">
-            <li><a href="#quienes-somos" className="hover:text-white transition-colors">Quiénes Somos</a></li>
-            <li><a href="#pilares" className="hover:text-white transition-colors">Pilares</a></li>
-            <li><a href="#servicios" className="hover:text-white transition-colors">Servicios</a></li>
-            <li><a href="#flota" className="hover:text-white transition-colors">Flota</a></li>
-            <li><a href="#contacto" className="hover:text-white transition-colors">Contacto</a></li>
+            <li><a href="/#quienes-somos" className="hover:text-white transition-colors">Quiénes Somos</a></li>
+            <li><a href="/#pilares" className="hover:text-white transition-colors">Pilares</a></li>
+            <li><a href="/#servicios" className="hover:text-white transition-colors">Servicios</a></li>
+            <li><a href="/#flota" className="hover:text-white transition-colors">Flota</a></li>
+            <li><a href="/#contacto" className="hover:text-white transition-colors">Contacto</a></li>
+            <li><a href="/trabaja-con-nosotros" className="hover:text-white transition-colors">Trabajá con nosotros</a></li>
           </ul>
         </div>
 

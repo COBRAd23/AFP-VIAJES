@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Formularios AFP Viajes</title>
+  </head>
+  <body>
+    <!--
+      Archivo de detección para Netlify Forms (no se muestra en la web).
+      La página /trabaja-con-nosotros la renderiza React (SSR), así que Netlify
+      no ve el formulario al hacer el deploy. Este HTML estático lo registra.
+      Los nombres de los campos tienen que coincidir EXACTAMENTE con los de
+      src/components/site/JobApplication.tsx.
+    -->
+    <form name="trabaja-con-nosotros" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" hidden>
+      <input type="hidden" name="form-name" value="trabaja-con-nosotros" />
+      <input name="bot-field" />
+      <input type="text" name="nombre" />
+      <input type="text" name="localidad" />
+      <input type="email" name="email" />
+      <input type="tel" name="telefono" />
+      <select name="puesto"><option value="">-</option></select>
+      <select name="licencia"><option value="">-</option></select>
+      <textarea name="mensaje"></textarea>
+      <input type="file" name="cv" />
+      <input type="checkbox" name="consentimiento" value="Acepto" />
+    </form>
+  </body>
+</html>

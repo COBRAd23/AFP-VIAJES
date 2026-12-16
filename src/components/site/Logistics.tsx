@@ -85,9 +85,14 @@ export function Logistics() {
   return (
     <>
       {/* HERO: texto sobre azul institucional + la Partner en panel claro */}
-      <section id="hero" className="relative bg-[#0c0f22] text-white overflow-hidden">
-        <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] min-h-dvh">
-          <div className="relative z-10 flex flex-col justify-end px-6 lg:pl-[max(1.5rem,calc((100vw-1440px)/2+1.5rem))] lg:pr-12 pt-36 pb-16 lg:pb-24">
+      {/* El fondo se parte al 50% en pantallas grandes; el contenido queda dentro del container,
+          así título e imagen quedan alineados en cualquier ancho de pantalla */}
+      <section
+        id="hero"
+        className="relative text-white overflow-hidden bg-[#0c0f22] lg:bg-[linear-gradient(90deg,#0c0f22_50%,#f3f4f6_50%)]"
+      >
+        <div className="container mx-auto px-6 grid lg:grid-cols-2 items-center lg:min-h-[min(100dvh,880px)]">
+          <div className="relative z-10 flex flex-col pt-36 pb-16 lg:py-28 lg:pr-12">
             <Reveal>
               <span className="inline-flex border border-white/25 rounded-full px-4 py-2 text-sunset text-xs tracking-[0.3em] uppercase font-semibold">
                 AFP Logística · Transporte liviano
@@ -125,7 +130,7 @@ export function Logistics() {
             </Reveal>
           </div>
 
-          <div className="relative bg-[#f3f4f6] text-graphite flex flex-col justify-center px-6 lg:px-12 py-14 lg:pt-32">
+          <div className="relative bg-[#f3f4f6] lg:bg-transparent text-graphite flex flex-col justify-center -mx-6 px-6 lg:mx-0 lg:pl-12 lg:pr-0 py-14 lg:py-28">
             <Reveal>
               <img
                 src={partnerImg}

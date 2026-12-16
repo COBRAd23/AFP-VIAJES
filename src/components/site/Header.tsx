@@ -41,10 +41,12 @@ export function Header() {
       }`}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
+        {/* El logo siempre vuelve al inicio de la home, también desde Logística */}
         <a
-          href={onLogistica ? "/logistica#hero" : "/#hero"}
+          href="/#hero"
           className="flex items-center"
-          aria-label={onLogistica ? "AFP Logística - Inicio" : "AFP Viajes - Inicio"}
+          aria-label={onLogistica ? "AFP Logística - Volver al inicio" : "AFP Viajes - Inicio"}
+          title="Volver al inicio"
         >
           <img
             src={onLogistica ? logoLogisticaWhite : logoWhite}
